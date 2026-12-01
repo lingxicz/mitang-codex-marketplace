@@ -1,0 +1,20 @@
+{
+  "name": "mitang",
+  "interface": {
+    "displayName": "蜜糖 Codex 插件市场"
+  },
+  "plugins": [
+    {
+      "name": "dramat-mitang",
+      "source": {
+        "source": "local",
+        "path": "./plugins/dramat-mitang"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}
